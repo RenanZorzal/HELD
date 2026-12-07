@@ -8,7 +8,7 @@ Você controla **Held**, o guardião da floresta, atravessando fases com inimigo
 
 - Leonardo Castro
 - Renan Zorzal Berger
-- Samuel Moura dos Santos
+- Samuel dos Santos Moura
 
 ## Controles
 
